@@ -1,15 +1,15 @@
-
 import SwiftUI
 
 @main
 struct AEBTDiscordModApp: App {
+    @StateObject private var settings = AEBTSettings()
+
     var body: some Scene {
         WindowGroup {
             ContentView()
-                .frame(
-                    maxWidth: .infinity,
-                    maxHeight: .infinity
-                )
+                .environmentObject(settings)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .background(Color.black)
                 .ignoresSafeArea(.all)
                 .preferredColorScheme(.dark)
         }
