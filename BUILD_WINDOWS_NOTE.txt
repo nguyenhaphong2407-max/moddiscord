@@ -1,0 +1,3 @@
+This is an iOS Xcode project. It cannot be compiled into an iPhone IPA on Windows.
+Use a Mac with Xcode, or a trusted Mac build service. After the unsigned IPA is generated,
+transfer it to iPhone and sign it with Esign using your own certificate and profile.
